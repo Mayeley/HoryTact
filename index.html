@@ -1,3 +1,48 @@
+
+Chargement des messages plus anciens…
+OK, super. Maintenant, au lieu d'ouvrir WhatsApp direct, moi chez la personne, on va faire comme tu as dit là. Maintenant, tu vois le retour, moi je peux recevoir genre une petite notif, ou toujours dans l'application Retact, mais quand ça revient, ça me fait une petite notif. Donc par rapport à ce bouton-là, exclusivement, donc ça me renvoie bonjour avec mon nom, que tel que tu as mis là, je viens de scanner ton code QR, ça m'affiche le prénom de la personne, genre le numéro de téléphone et plus l'information que la personne aura accepté de mettre. Donc numéro de téléphone, la personne met son téléphone, et Snap, bah la personne rajoute son Snap. Maintenant, ce serait bien aussi, ouais. Ça c'est bon déjà. Si je reçois ça, c'est bon déjà. Maintenant, si la personne maintenant, donc quand la personne va scanner, ce que je veux, que ça apparaisse, au lieu que ça ouvre son WhatsApp à lui, que ça ouvre un petit formulaire. Donc la personne scanne ou ça ouvre un petit formulaire qui me sera envoyé alors par la suite, une fois que la personne a validé. Donc maintenant, au lieu de mettre un truc de con, moi tu m'as dit, je face, hello, genre bonjour, ou hello, moi c'est Deva, tu me partages tes coordonnées, genre un message comme ça quoi. Tu dis, quelles coordonnées, quel moyen de communication, quelles coordonnées tu veux me partager, tu vois, un truc comme ça, un peu cassé, s'il est pas trop long. Et puis à la proposition. Notre première ligne, prénom, donc entre ton prénom, par exemple, entre ton prénom, et puis on a téléphone, ça met la place où la personne peut rajouter son téléphone, ou Snapchat. Donc pour les raisons, ça s'arrête là. J'ai pas besoin d'Instagram ou autre. Sinon non, pas après Instagram ou autre. Juste téléphone pour le WhatsApp. Donc au lieu de mettre téléphone, oui, on met juste téléphone ou WhatsApp, je m'en fous. Non, au lieu de téléphone, on peut mettre WhatsApp, on met le WhatsApp, et puis Snapchat, on se limite à ça. WhatsApp, Snapchat. Et puis une fois que la personne valide, bah moi je reçois une petite notif de mon application là, et puis je peux ouvrir et puis je vois les coordonnées que la personne a partagées.
+…
+Interruption à votre demande après 0s
+OK, super. Maintenant, au lieu d'ouvrir WhatsApp direct, moi chez la personne, on va faire comme tu as dit là. Maintenant, tu vois le retour, moi je peux recevoir genre une petite notif, ou toujours dans l'application Retact, mais quand ça revient, ça me fait une petite notif. Donc par rapport à ce bouton-là, exclusivement, donc ça me renvoie bonjour avec mon nom, que tel que tu as mis là, je viens de scanner ton code QR, ça m'affiche le prénom de la personne, genre le numéro de téléphone et plus l'information que la personne aura accepté de mettre. Donc numéro de téléphone, la personne met son téléphone, et Snap, bah la personne rajoute son Snap. Maintenant, ce serait bien aussi, ouais. Ça c'est bon déjà. Si je reçois ça, c'est bon déjà. Maintenant, si la personne maintenant, donc quand la personne va scanner, ce que je veux, que ça apparaisse, au lieu que ça ouvre son WhatsApp à lui, que ça ouvre un petit formulaire. Donc la personne scanne ou ça ouvre un petit formulaire qui me sera envoyé alors par la suite, une fois que la personne a validé. Donc maintenant, au lieu de mettre un truc de con, moi tu m'as dit, je face, hello, genre bonjour, ou hello, moi c'est Deva, tu me partages tes coordonnées, genre un message comme ça quoi. Tu dis, quelles coordonnées, quel moyen de communication, quelles coordonnées tu veux me partager, tu vois, un truc comme ça, un peu cassé, s'il est pas trop long. Et puis à la proposition. Notre première ligne, prénom, donc entre ton prénom, par exemple, entre ton prénom, et puis on a téléphone, ça met la place où la personne peut rajouter son téléphone, ou Snapchat. Donc pour les raisons, ça s'arrête là. J'ai pas besoin d'Instagram ou autre. Sinon non, pas après Instagram ou autre. Juste téléphone pour le WhatsApp. Donc au lieu de mettre téléphone, oui, on met juste téléphone ou WhatsApp, je m'en fous. Non, au lieu de téléphone, on peut mettre WhatsApp, on met le WhatsApp, et puis Snapchat, on se limite à ça. WhatsApp, Snapchat. Et puis une fois que la personne valide, bah moi je reçois une petite notif de mon application là, et puis je peux ouvrir et puis je vois les coordonnées que la personne a partagées.
+…
+Oui, j’ai bien compris le fonctionnement souhaité :
+
+La personne scanne ton QR.
+Une page HoryTact affiche :
+Hello, moi c’est Deva 👋
+Quel moyen de communication souhaites-tu partager avec moi ?
+
+Elle indique son prénom.
+Elle remplit WhatsApp, Snapchat, ou les deux.
+Elle accepte de partager ces informations et appuie sur Partager mes coordonnées.
+Dans ton HoryTact, une cloche avec un badge rouge t’indique une nouvelle réponse.
+En ouvrant la notification, tu retrouves les coordonnées partagées et peux contacter la personne.
+Pour rendre cela réellement fonctionnel et privé, il faut relier HoryTact à une petite base de données en ligne. Je recommande Supabase, dont l’offre gratuite suffit largement : les visiteurs pourront uniquement envoyer le formulaire, tandis que toi seul pourras lire et supprimer les réponses.
+
+Cette première version donnera une notification dans HoryTact lorsque tu l’ouvres. Une véritable alerte Android quand HoryTact est complètement fermé pourra être ajoutée ensuite.
+
+La prochaine étape consiste donc à créer le projet Supabase gratuit, puis à intégrer ses deux informations de connexion dans ton fichier. Le formulaire seul peut être ajouté immédiatement, mais sans cette connexion, les coordonnées ne pourraient pas t’être transmises.
+
+
+Convertir en PDF
+Pièce jointe utilisateur
+Pièce jointe utilisateur
+Ok avant on va régler ce petit problème,  image 1 quand j'ouvre l'app , image2 quand je scrolle vers le bas et que je clique sur n'importe quoi ça ne centralise pas le code qr mais ça le pousse vers le haut, peut importe sur ce que j'ai cliqué
+C’est corrigé. Le QR est désormais centré par rapport à l’écran visible, même lorsque tu as scrollé tout en bas de l’application. Le défilement est aussi bloqué pendant l’affichage du QR.
+
+Voici la version mise à jour : :chatgpt-content-reference{index="0"}
+
+Remplace ton index.html par ce contenu sur GitHub, attends le déploiement, puis teste après avoir vidé le cache ou en navigation privée.
+
+
+Texte collé(1).txt
+Document
+
+Convertir en PDF
+
+
+
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
